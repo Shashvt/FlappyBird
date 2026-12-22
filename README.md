@@ -241,9 +241,6 @@ This project demonstrates practical implementation of several programming and ga
 - Add more visual themes and customization options.
 - Introduce online score storage and multiplayer functionality.
 
-## 📜 Version History
-
-For detailed updates and changes across versions, see [CHANGELOG.md](CHANGELOG.md).
 
 ## 👨‍💻 Author
 
